@@ -19,3 +19,35 @@ You will find it on your start-screen labeled as WinDbg (X86), when you have fou
 
 _**If WinDbg is not running as Administrator, you will get an error when trying to attach to PlayOnline, so it is vital you do it.**_
 
+
+
+
+
+
+
+Attaching WinDbg to POL and creating a dump
+First, start POL through launcher.exe (the usual way to start POL with Windower.
+
+Then go back to WinDbg and go to File > Attach to a Process. Select pol.exe from the list and hit OK.
+
+At this point POL will hang. This is completely normal. In WinDbg hit F5 to let POL continue. If you see BUSY Debuggee is running... at the bottom of the command window in WinDbg, POL is running. Whenever you don't see that, or POL hangs, return to WinDbg and hit F5 again. This might happen a few times when POL loads DLLs. The window will read something like this:
+
+    (71f0.7068): Access violation - code c0000005 (first chance)
+First chance exceptions are reported before any exception handling.
+This exception may be expected and handled.
+*** ERROR: Symbol file could not be found.  Defaulted to export symbols for C:\Program Files (x86)\Windower 3.4\plugins\spellcast.dll - 
+spellcast!CreateInstance+0x7f79d:
+00000000`1e5c44dd 8908            mov     dword ptr [eax],ecx ds:002b:00000000`00000000=????????
+When you reach the point where POL or FFXI normally crashes, it will now hang, and you should see something like the following in the command window:
+
+(71f0.72a0): C++ EH exception - code e06d7363 (first chance)
+(71f0.72a0): C++ EH exception - code e06d7363 (!!! second chance !!!)
+*** ERROR: Symbol file could not be found.  Defaulted to export symbols for KERNEL32.dll - 
+KERNEL32!RaiseException+0x59:
+00000000`7734f35f c9              leave
+*** WARNING: Unable to verify checksum for Hook.dll
+*** ERROR: Symbol file could not be found.  Defaulted to export symbols for Hook.dll - 
+*** WARNING: Unable to verify checksum for C:\Program Files (x86)\PlayOnline\SquareEnix\FINAL FANTASY XI\FFXiMain.dll
+*** ERROR: Symbol file could not be found.  Defaulted to export symbols for C:\Program Files (x86)\PlayOnline\SquareEnix\FINAL FANTASY XI\FFXiMain.dll - 
+*** ERROR: Symbol file could not be found.  Defaulted to export symbols for C:\Windows\SysWOW64\nvd3dum.dll -
+Once the game has crashed and WinDBG has shown the error popped up, you can now create a dump.
