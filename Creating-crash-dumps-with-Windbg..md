@@ -19,16 +19,15 @@ You will find it on your start-screen labeled as WinDbg (X86), when you have fou
 
 _**If WinDbg is not running as Administrator, you will get an error when trying to attach to PlayOnline, so it is vital you do it.**_
 
+## Attaching WinDbg to POL and creating a dump
 
-
-
-
-Attaching WinDbg to POL and creating a dump
-First, start POL through launcher.exe (the usual way to start POL with Windower.
+First, start FFXI through launcher.exe _(the usual way to start POL with Windower)_.
 
 Then go back to WinDbg and go to File > Attach to a Process. Select pol.exe from the list and hit OK.
 
-At this point POL will hang. This is completely normal. In WinDbg hit F5 to let POL continue. If you see BUSY Debuggee is running... at the bottom of the command window in WinDbg, POL is running. Whenever you don't see that, or POL hangs, return to WinDbg and hit F5 again. This might happen a few times when POL loads DLLs. The window will read something like this:
+At this point POL will hang. This is completely normal. In WinDbg hit F5 to let POL continue, try not to take too long as it can cause you to disconnect.
+
+If you see "BUSY Debuggee is running..." at the bottom of the command window in WinDbg, POL is running. Whenever you don't see that, or POL hangs, return to WinDbg and hit F5 again. This might happen a few times when POL loads DLLs, it's nothing to be alarmed about, just skip through them. The window will read something like this:
 
 	(71f0.7068): Access violation - code c0000005 (first chance)
 	First chance exceptions are reported before any exception handling.
@@ -50,4 +49,4 @@ When you reach the point where POL or FFXI normally crashes, it will now hang, a
 	*** ERROR: Symbol file could not be found.  Defaulted to export symbols for C:\Program Files (x86)\PlayOnline\SquareEnix\FINAL FANTASY XI\FFXiMain.dll - 
 	*** ERROR: Symbol file could not be found.  Defaulted to export symbols for C:\Windows\SysWOW64\nvd3dum.dll -
 
-Once the game has crashed and WinDBG has shown the error popped up, you can now create a dump.
+Once the game has crashed and WinDbg has shown the error popped up, you can now create a dump.
