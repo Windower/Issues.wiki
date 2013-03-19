@@ -12,12 +12,10 @@ After downloading it, follow the simple installation instruction given with it, 
 ## Running WinDbg
 
 ### On Windows XP, Vista and 7
-You will find WinDbg (X86) on your start-menu under All Programs >> Debugging Tools for Windows. If you are on Vista or 7 you will then need to run this as an Administrator, to do this right click the shortcut, go to properties, click Open File Location. Then right click windbg.exe (the .exe may be hidden, if so it'll just say windbg) and go to properties. Click the compatibility tab and put a checkbox on "Run as Administrator". In the future you will be able to use the shortcut icon.
+You will find WinDbg (X86) on your start-menu under All Programs >> Debugging Tools for Windows. If you are on Vista or 7 you will then need to run this as an Administrator, to do this right click the shortcut, go to properties, click Open File Location. Then right click windbg.exe (the .exe may be hidden, if so it'll just say windbg) and go to properties. Click the compatibility tab and put a checkbox on "Run as Administrator". Now double click windbg or open it from your start menu again, and it'll prompt UAC if its enabled to run as administrator, click yes and it will open.
 
 ### On Windows 8
-You will find it on your start-screen labeled as WinDbg (X86), when you have found it, right click it, and click the "Run as Administrator" option
+You will find it on your start-screen labeled as WinDbg (X86), when you have found it, right click it, and click the "Run as Administrator" option. You may receive a UAC prompt if its enabled to run as administrator, click yes and it will open.
 
+_**If WinDbg is not running as Administrator, you will get an error when trying to attach to PlayOnline, so it is vital you do it.**_
 
-Now double click windbg or open it from your start menu again, and itll prompt UAC if its enabled to run as administrator, click yes and it will open.
-
-If WinDBG is not running as Administrator, you will get an error when trying to attach to PlayOnline.
