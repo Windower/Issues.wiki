@@ -12,13 +12,11 @@ After downloading it, follow the simple installation instruction given with it, 
 ## Running WinDbg
 
 ### On Windows XP, Vista and 7
-You will find WinDbg (X86) on your start-menu under All Programs >> Debugging Tools for Windows.
+You will find WinDbg (X86) on your start-menu under All Programs >> Debugging Tools for Windows. If you are on Vista or 7 you will then need to run this as an Administrator, to do this right click the shortcut, go to properties, click Open File Location. Then right click windbg.exe (the .exe may be hidden, if so it'll just say windbg) and go to properties. Click the compatibility tab and put a checkbox on "Run as Administrator". In the future you will be able to use the shortcut icon.
 
 ### On Windows 8
-You will find it on your start-screen labeled as WinDbg (X86)
+You will find it on your start-screen labeled as WinDbg (X86), when you have found it, right click it, and click the "Run as Administrator" option
 
-On Windows Vista, 7 and 8 you will need to run WinDBG as administrator.
-Right click the shortcut, go to properties, click Open File Location. Then right click windbg.exe (the .exe may be hidden, if so itll just say windbg) and go to properties. Click the compatability tab and put a checkbox on Run as Administrator.
 
 Now double click windbg or open it from your start menu again, and itll prompt UAC if its enabled to run as administrator, click yes and it will open.
 
