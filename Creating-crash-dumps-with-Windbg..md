@@ -8,3 +8,18 @@ In this we'll cover how to download and install WinDbg, how to attach it to your
 WinDbg is the debugger offered by Microsoft with the Windows SDK. There are a few ways you can get this, either by downloading the complete Windows SDK from [Microsofts site](http://msdn.microsoft.com/en-us/windows/hardware/gg463009.aspx) which comes with various other things you probably will never need, or alternatively some nice individual has been taking WinDbg out of the SDK and repackaging it, which you can get from [CodeMachine](http://www.codemachine.com/resources.html). _**If you're downloading it from CodeMachine, ensure you download the 32-bit version.**_
 
 After downloading it, follow the simple installation instruction given with it, install it to the default place and so on.
+
+## Running WinDbg
+
+### On Windows XP, Vista and 7
+You will find WinDbg (X86) on your start-menu under All Programs >> Debugging Tools for Windows.
+
+### On Windows 8
+You will find it on your start-screen labeled as WinDbg (X86)
+
+On Windows Vista, 7 and 8 you will need to run WinDBG as administrator.
+Right click the shortcut, go to properties, click Open File Location. Then right click windbg.exe (the .exe may be hidden, if so itll just say windbg) and go to properties. Click the compatability tab and put a checkbox on Run as Administrator.
+
+Now double click windbg or open it from your start menu again, and itll prompt UAC if its enabled to run as administrator, click yes and it will open.
+
+If WinDBG is not running as Administrator, you will get an error when trying to attach to PlayOnline.
