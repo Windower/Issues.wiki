@@ -19,7 +19,7 @@ You will find it on your start-screen labeled as WinDbg (X86), when you have fou
 
 _**If WinDbg is not running as Administrator, you will get an error when trying to attach to PlayOnline, so it is vital you do it.**_
 
-## Attaching WinDbg to POL and creating a dump
+## Attaching WinDbg to POL
 
 First, start FFXI through launcher.exe _(the usual way to start POL with Windower)_.
 
@@ -36,6 +36,8 @@ If you see "BUSY Debuggee is running..." at the bottom of the command window in 
 	spellcast!CreateInstance+0x7f79d:
 	00000000`1e5c44dd 8908            mov     dword ptr [eax],ecx ds:002b:00000000`00000000=????????
 
+## Hitting the Crash
+
 When you reach the point where POL or FFXI normally crashes, it will now hang, and you should see something like the following in the command window:
 
 	(71f0.72a0): C++ EH exception - code e06d7363 (first chance)
@@ -50,3 +52,8 @@ When you reach the point where POL or FFXI normally crashes, it will now hang, a
 	*** ERROR: Symbol file could not be found.  Defaulted to export symbols for C:\Windows\SysWOW64\nvd3dum.dll -
 
 Once the game has crashed and WinDbg has shown the error popped up, you can now create a dump.
+
+## Creating your Crash dump
+
+Now that the game has crashed out, you can create the dump. To do this you will want to type a command in the command box, where "Debuggee is running" use to display (it should now be a white box instead of saying Debuggee is running if you crashed) as shown below:
+![WinDbg](http://wiki.windower.net/download/attachments/2589115/windbg.png?version=1&modificationDate=1323312716000)
