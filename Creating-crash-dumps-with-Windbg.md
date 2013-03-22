@@ -5,7 +5,7 @@ In this we'll cover how to download and install WinDbg, how to attach it to your
 
 ## Downloading and Installing WinDbg
 
-WinDbg is the debugger offered by Microsoft with the Windows SDK. There are a few ways you can get this, either by downloading the complete Windows SDK from [Microsofts site](http://msdn.microsoft.com/en-us/windows/hardware/gg463009.aspx) which comes with various other things you probably will never need, or alternatively some nice individual has been taking WinDbg out of the SDK and repackaging it, which you can get from [CodeMachine](http://www.codemachine.com/resources.html). _**If you're downloading it from CodeMachine, ensure you download the 32-bit version.**_
+WinDbg is the debugger offered by Microsoft with the Windows SDK. There are a few ways you can get this, either by downloading the complete Windows SDK from [Microsofts site](http://msdn.microsoft.com/en-us/windows/hardware/gg463009.aspx) which comes with various other things you probably will never need, or alternatively some nice individual has been taking WinDbg out of the SDK and repackaging it, which you can get from [CodeMachine](http://www.codemachine.com/resources.html). _**If you're downloading it from CodeMachine, ensure you download the 32-bit version regardless of your Windows version.**_
 
 After downloading it, follow the simple installation instruction given with it, install it to the default place and so on.
 
