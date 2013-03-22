@@ -58,7 +58,7 @@ Once the game has crashed and WinDbg has shown the error popped up, you can now 
 Now that the game has crashed out, you can create the dump. To do this you will want to type a command in the command box, where "Debuggee is running" use to display (it should now be a white box instead of saying Debuggee is running if you crashed) as shown below:
 ![WinDbg](http://wiki.windower.net/download/attachments/2589115/windbg.png?version=1&modificationDate=1323312716000)
 
-The command you want to type is `.dump /m C:\filename.dmp`. That is a period before the word dump (_**very important!**_) Save the file anywhere you choose, and give it a name that has some meaning like "spellcast_cure3crash.dmp".
+The command you want to type is `.dump /m C:\filename.dmp`. That is a period before the word dump ( _**very important!**_ ) Save the file anywhere you choose, and give it a name that has some meaning like "spellcast_cure3crash.dmp".
 
 Then, upload the file in some way, so the developers can get ahold of it, use a free hosting site if you need, just dont use mediafire, it doesnt work for some. [MegaFileUpload](http://www.megafileupload.com/) works well.
 
