@@ -12,6 +12,6 @@ New issues are created by going [here](https://github.com/Windower/Issues/issues
 
 **Windower settings**: _Please state the settings you are using, you can copy these from the settings.xml (v4) or launcher.ini (v3.4) in your Windower folder, make sure they are for the correct profile though._
 
-**Steps to replicate the issue**: _This is very important, please give the steps you take to create the issue in as much detail as possible, if you can't replicate it, then we most likely can't either._
+**Details of how the issue happened**: _This is very important, in as much details as possible, please tell us how you got to the problem. If you can give steps to create the issue every time then thats great, it not then try to explain what happened, such as you were in Bastok Markets spamming Cure 1 on yourself for 10 minutes._
 
 **Crash Dump**: _This isn't always required, but if you do have one then it may help us. For more information on creating crash dumps go to [here](https://github.com/Windower/Issues/wiki/Creating-crash-dumps-with-Windbg)._
