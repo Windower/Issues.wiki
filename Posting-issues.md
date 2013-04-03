@@ -1,5 +1,7 @@
 When posting issues, to help us to with fixing them, if you would use the following template when posting then it would help us greatly, simply copy and paste it into a new issue and fill spaces. If you are posting a suggestion/idea then you don't need to use this template, but please be descriptive in what you're saying otherwise it will be closed.
 
+New issues are created by going [here](https://github.com/Windower/Issues/issues/new).
+
 **Description of issue**: _Add a description here of the issue you are having._
 
 **Operating system**: _Please state the operating system you are on, such as Windows 7._
@@ -12,4 +14,4 @@ When posting issues, to help us to with fixing them, if you would use the follow
 
 **Steps to replicate the issue**: _This is very important, please give the steps you take to create the issue in as much detail as possible, if you can't replicate it, then we most likely can't either._
 
-**Crash Dump**: _This isn't always required, but if you do have one then it may help us. For more information on creating crash dumps go to (here)[https://github.com/Windower/Issues/wiki/Creating-crash-dumps-with-Windbg]._
+**Crash Dump**: _This isn't always required, but if you do have one then it may help us. For more information on creating crash dumps go to [here](https://github.com/Windower/Issues/wiki/Creating-crash-dumps-with-Windbg)._
