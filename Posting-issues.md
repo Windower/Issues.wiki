@@ -1,4 +1,15 @@
 When posting issues, to help us to with fixing them, if you would use the following template when posting then it would help us greatly, simply copy and paste it into a new issue and fill spaces. If you are posting a suggestion/idea then you don't need to use this template, but please be descriptive in what you're saying otherwise it will be closed.
 
 Description of issue: _Add a description here of the issue you are having._
+
+Operating system: _Please state the operating system you are on, such as Windows 7._
+
 Windower version: _Please state the version of Windower you're using._
+
+Windower plugins/addons/other: _Please state ALL plugins, addons or other third-party tools you are using, this is VERY important._
+
+Windower settings: _Please state the settings you are using, you can copy these from the settings.xml (v4) or launcher.ini (v3.4) in your Windower folder, make sure they are for the correct profile though.
+
+Steps to replicate the issue: _This is very important, please give the steps you take to create the issue in as much detail as possible, if you can't replicate it, then we most likely can't either._
+
+Crash Dump: _This isn't always required, but if you do have one then it may help us. For more information on creating crash dumps go to (here)[https://github.com/Windower/Issues/wiki/Creating-crash-dumps-with-Windbg]._
