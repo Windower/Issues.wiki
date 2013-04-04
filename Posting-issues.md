@@ -1,4 +1,8 @@
-When posting issues, to help us to with fixing them, if you would use the following template when posting then it would help us greatly, simply copy and paste it into a new issue and fill spaces. If you are posting a suggestion/idea then you don't need to use this template, but please be descriptive in what you're saying otherwise it will be closed.
+When posting issues, to help us to with fixing them, if you would use the following template when posting then it would help us greatly, simply copy and paste it into a new issue and fill spaces.
+
+If you are posting a suggestion/idea then you don't need to use this template, but please be descriptive in what you're saying otherwise it will be closed.
+
+Before posting a new issue, please do a search to make sure the issue hasn't been posted already, and if it has, please dump that post instead. [Go here for the search tool](https://github.com/Windower/Issues/issues/search?q=).
 
 New issues are created by going [here](https://github.com/Windower/Issues/issues/new).
 
