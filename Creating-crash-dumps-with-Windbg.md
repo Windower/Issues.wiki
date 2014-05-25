@@ -5,25 +5,23 @@ In this we'll cover how to download and install WinDbg, how to attach it to your
 
 ## Downloading and Installing WinDbg
 
-WinDbg is the debugger offered by Microsoft with the Windows SDK. There are a few ways you can get this, either by downloading the complete Windows SDK from [Microsofts site](http://msdn.microsoft.com/en-us/windows/hardware/gg463009.aspx) which comes with various other things you probably will never need, or alternatively some nice individual has been taking WinDbg out of the SDK and repackaging it, which you can get from [CodeMachine](http://www.codemachine.com/resources.html). _**If you're downloading it from CodeMachine, ensure you download the 32-bit version regardless of your Windows version.**_
-
-After downloading it, follow the simple installation instruction given with it, install it to the default place and so on.
+WinDbg is the debugger offered by Microsoft with the [Windows SDK](http://www.microsoft.com/en-us/download/details.aspx?id=8279). **You only need to install the Debugging Tools for Windows**
 
 ## Running WinDbg
 
 ### On Windows XP, Vista and 7
-You will find WinDbg (X86) on your start-menu under All Programs >> Debugging Tools for Windows. If you are on Vista or 7 you will then need to run this as an Administrator, to do this right click the shortcut, go to properties, click Open File Location. Then right click windbg.exe (the .exe may be hidden, if so it'll just say windbg) and go to properties. Click the compatibility tab and put a checkbox on "Run as Administrator". Now double click windbg or open it from your start menu again, and it'll prompt UAC if its enabled to run as administrator, click yes and it will open.
+You will find `WinDbg (X86)` in your start menu under `All Programs > Debugging Tools for Windows`. If you are on Vista or 7 you will then need to run this as an Administrator. To do this right click the shortcut, click "Run as administrator", and accept the UAC prompt.
 
 ### On Windows 8
-You will find it on your start-screen labeled as WinDbg (X86), when you have found it, right click it, and click the "Run as Administrator" option. You may receive a UAC prompt if its enabled to run as administrator, click yes and it will open.
+You will find it on your start-screen labeled as `WinDbg (X86)`, when you have found it, right click it, and click the "Run as administrator" option. You may receive a UAC prompt if its enabled to run as administrator, click yes and it will open.
 
-_**If WinDbg is not running as Administrator, you will get an error when trying to attach to PlayOnline, so it is vital you do it.**_
+_**If WinDbg is not running as an administrator, you will get an error when trying to attach to PlayOnline, so it is vital you do it.**_
 
 ## Attaching WinDbg to POL
 
 First, start FFXI through launcher.exe _(the usual way to start POL with Windower)_.
 
-Then go back to WinDbg and go to File > Attach to a Process. Select pol.exe from the list and hit OK.
+Then go back to WinDbg and go to `File > Attach to a Process`. Select `pol.exe` from the list and hit OK.
 
 At this point POL will hang. This is completely normal. In WinDbg hit F5 to let POL continue, try not to take too long as it can cause you to disconnect.
 
@@ -55,17 +53,16 @@ Once the game has crashed and WinDbg has shown the error popped up, you can now 
 
 ## Creating your Crash dump
 
-Now that the game has crashed out, you can create the dump. To do this you will want to type a command in the command box, where "Debuggee is running" use to display (it should now be a white box instead of saying Debuggee is running if you crashed) as shown below:
-![WinDbg](http://wiki.windower.net/download/attachments/2589115/windbg.png?version=1&modificationDate=1323312716000)
+Now that the game has crashed out, you can create the dump. To do this you will want to type a command in the command box, where "Debuggee is running" used to display. (It should now be a white box instead of saying Debuggee is running if you crashed)
 
-The command you want to type is `.dump /m C:\filename.dmp`. That is a period before the word dump ( _**very important!**_ ) Save the file anywhere you choose, and give it a name that has some meaning like "spellcast_cure3crash.dmp".
+The command you want to type is `.dump /m C:\filename.dmp`. That is a period before the word dump (_**very important!**_) Save the file anywhere you choose, and give it a name that has some meaning like "spellcast_cure3crash.dmp".
 
-Then, upload the file in some way, so the developers can get ahold of it, use a free hosting site if you need, just dont use mediafire, it doesnt work for some. [MegaFileUpload](http://www.megafileupload.com/) works well.
+Then, upload the file in some way, so the developers can get ahold of it, use a free hosting site if you need, just don't use MediaFire, it doesn't work for some.
 
 Once you have your dump uploaded, create a new issue on the tracker, unless the issue already exists, and drop a link to the file you uploaded.
 
 ## Detaching WinDbg
 
-Whenever you want to detach WinDbg from POL or FFXI, just go to Debug >> Detach Debuggee. If POL or FFXI had crashed, it will then crash as usual. If it was running normally, it will continue running normally.
+Whenever you want to detach WinDbg from POL or FFXI, just go to `Debug > Detach Debuggee`. If POL or FFXI had crashed, it will then crash as usual. If it was running normally, it will continue running normally.
 
-If POL is running normal and hasnt crashed yet, you will need to go to Debug >> Break first before Detaching.
+If POL is running normal and hasn't crashed yet, you will need to go to `Debug > Break` first before Detaching.
