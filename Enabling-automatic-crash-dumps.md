@@ -1,0 +1,3 @@
+**Note:** The WinDbg method of creating crash dumps has more options and is more flexible but requires you to attach a debugger and manually initiate the dumping. It should only be used if the method described here does not provide enough information for us and we request something else.
+
+To enable automatic crash dumps, download [this file](https://googledrive.com/host/0B1-GYvFFRpK6WlVQZnBKbzdycTA/DumpSetup.exe), place it in your Windower folder and then run it. Now every time you crash a crash dump should appear in Windower/dumps/.
