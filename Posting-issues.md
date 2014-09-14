@@ -18,4 +18,4 @@ New issues are created by going [here](https://github.com/Windower/Issues/issues
 
 **Details of how the issue happened**: _This is very important, in as much details as possible, please tell us how you got to the problem. If you can give steps to create the issue every time then thats great, it not then try to explain what happened, such as you were in Bastok Markets spamming Cure 1 on yourself for 10 minutes._
 
-**Crash Dump**: _This isn't always required, but if you do have one then it may help us. For more information on creating crash dumps go to [here](https://github.com/Windower/Issues/wiki/Creating-crash-dumps-with-Windbg)._
+**Crash Dump**: _This isn't always required, but if you do have one then it may help us. For more information on creating crash dumps go to [here](https://github.com/Windower/Issues/wiki/Home)._
