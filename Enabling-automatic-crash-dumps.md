@@ -1,4 +1,4 @@
-To enable automatic crash dumps, download [this file](https://update.windower.net/DumpSetup.exe), place it in your Windower folder and then run it. Now every time you crash a crash dump should appear in Windower/dumps/. This does not require a system reboot or even relaunching POL, it should work from the moment the file is run.
+To enable automatic crash dumps, download [this file](https://files.windower.net/tools/DumpSetup.exe), place it in your Windower folder and then run it. Now every time you crash a crash dump should appear in Windower/dumps/. This does not require a system reboot or even relaunching POL, it should work from the moment the file is run.
 
 It will save up to four crash dumps, any further crash dumps created will overwrite the oldest one in the folder. This is done due to space concerns, as a single crash dump will usually take up 20-30MB and leaving this unlimited could eat up hard drive space quickly.
 
